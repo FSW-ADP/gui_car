@@ -1,0 +1,10 @@
+<RCC>
+  <qresource prefix="general">
+    <file>warning.png</file>
+    <file>SW_Arch_General_woLegend_v2.jpg</file>
+    <file>greendot.png</file>
+  </qresource>
+  <qresource prefix="Street Signs">
+    <file>street signs/274-100.png</file>
+  </qresource>
+</RCC>
