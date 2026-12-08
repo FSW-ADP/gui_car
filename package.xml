@@ -19,8 +19,8 @@
   <build_depend>routegoal_msgs</build_depend>
   <build_depend>recorder_msgs</build_depend>
 
-  <build_depend>Qt5 Core</build_depend>
-  <build_depend>Core</build_depend>
+  <build_depend>qtbase5-dev</build_depend>
+  <build_depend>qtdeclarative5-dev</build_depend>
   <build_depend>nav_msgs</build_depend>
   
 

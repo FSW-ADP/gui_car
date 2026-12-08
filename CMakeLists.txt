@@ -1,9 +1,14 @@
 cmake_minimum_required(VERSION 3.5)
 project(adp_gui)
 
-# set this to your specific Qt installation folder
-# else error msg: "version `Qt_5.15' not found" when executing the gui
-set(CMAKE_INSTALL_RPATH "/home/fsw/Qt/5.15.2/gcc_64/lib")
+# By default the system Qt5 (installed via rosdep: qtbase5-dev, qtdeclarative5-dev) is used.
+# Only when using a separately installed Qt, pass its lib folder so the GUI finds it at runtime
+# (otherwise: "version `Qt_5.15' not found"), e.g.:
+#   colcon build --cmake-args -DQT_LIB_DIR=$HOME/Qt/5.15.2/gcc_64/lib -DCMAKE_PREFIX_PATH=$HOME/Qt/5.15.2/gcc_64
+set(QT_LIB_DIR "" CACHE PATH "Lib folder of a custom Qt installation (empty = system Qt)")
+if(QT_LIB_DIR)
+  set(CMAKE_INSTALL_RPATH "${QT_LIB_DIR}")
+endif()
 
 # Default to C99
 if(NOT CMAKE_C_STANDARD)
