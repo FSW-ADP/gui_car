@@ -1,0 +1,4 @@
+This product includes the Qt "Map Viewer" QML example
+(src/routing_node_gui/resources/mapviewer/).
+Copyright (C) 2017 The Qt Company Ltd.
+Used under the BSD license option offered in the headers of those files.
